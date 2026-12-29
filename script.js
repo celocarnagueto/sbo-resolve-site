@@ -94,3 +94,23 @@ if (CONFIG.googleAvaliar) {
   a.className = "btn linha-escura"; a.textContent = "Avalie a gente no Google"; a.href = CONFIG.googleAvaliar; abrir(a);
   document.getElementById("google").append(a);
 }
+
+// Blocos surgem conforme a página rola
+if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const olho = new IntersectionObserver(itens => {
+    let n = 0;
+    itens.forEach(({ isIntersecting, target }) => {
+      if (!isIntersecting) return;
+      target.style.setProperty("--atraso", `${n++ * 0.09}s`);
+      target.classList.add("aberto");
+      olho.unobserve(target);
+    });
+  }, { rootMargin: "0px 0px -8% 0px" });
+  const preparar = () => document.querySelectorAll("section:not(.hero) h2, section:not(.hero) h3:not(li h3, article h3), section:not(.hero) > p, .servicos article, .video, .passos li, .regiao > *, #form, details").forEach(el => {
+    if (el.classList.contains("surge")) return;
+    el.classList.add("surge"); olho.observe(el);
+  });
+  preparar();
+  // vídeos trocados pelo filtro ou por "Mostrar mais"
+  new MutationObserver(preparar).observe(document.getElementById("soltos"), { childList: true });
+}

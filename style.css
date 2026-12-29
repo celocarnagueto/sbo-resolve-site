@@ -59,3 +59,25 @@ footer{text-align:center;color:#fff;padding:48px 20px 110px}footer p{margin-top:
 @media(min-width:760px){.servicos{grid-template-columns:1fr 1fr}.passos ol{grid-template-columns:repeat(4,1fr)}}
 @media(min-width:920px){nav{display:flex}.hero{grid-template-columns:1.15fr 1fr;align-items:center}.regiao,.azul{grid-template-columns:1fr 1.2fr;align-items:center}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Fundo: trilhas de circuito e luzes azuis */
+.hero,.escuro,footer{position:relative;isolation:isolate}
+.hero{background:radial-gradient(60% 50% at 78% 52%,#1466ffaa,transparent 70%),radial-gradient(50% 40% at 0 0,#18a8ff40,transparent 70%),var(--noite);overflow:hidden}
+.hero::before,.escuro::before,footer::before{content:"";position:absolute;inset:0;z-index:-1;background:url(img/circuito.svg);pointer-events:none}
+.hero::before{-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
+.escuro{background:radial-gradient(40% 18% at 100% 8%,#0b4fe866,transparent),radial-gradient(45% 20% at 0 60%,#18a8ff33,transparent),var(--noite)}
+.azul{background:radial-gradient(80% 90% at 0 0,#1b86ff,transparent 65%),linear-gradient(150deg,var(--royal),#07287f)}
+section.claro:not(.regiao){background:radial-gradient(#0b4fe81c 1.2px,transparent 1.6px) 0 0/24px 24px,linear-gradient(#fff,#f1f6fe)}
+section.regiao{background:linear-gradient(160deg,#e6f0ff,#f7faff)}
+.servicos article{background:#fff;border-radius:0 0 12px 12px;padding:20px 20px 26px;margin-bottom:20px;box-shadow:0 14px 34px -22px #0b3da880}
+
+/* Surgir ao rolar (só com JavaScript e sem "reduzir movimento") */
+.surge{opacity:0;transform:translateY(46px) scale(.95);clip-path:inset(12% 6% round 14px);transition:opacity .7s ease,transform .8s cubic-bezier(.2,.8,.2,1),clip-path .8s cubic-bezier(.2,.8,.2,1);transition-delay:var(--atraso,0s)}
+.surge.aberto{opacity:1;transform:none;clip-path:inset(-60px round 0)}
+@media(prefers-reduced-motion:no-preference){
+  .telhado{animation:descer .8s cubic-bezier(.2,.8,.2,1) both}
+  .comodos button{animation:abrir .55s cubic-bezier(.2,.8,.2,1) both}
+  .comodos button:nth-child(2){animation-delay:.12s}.comodos button:nth-child(3){animation-delay:.24s}.comodos button:nth-child(4){animation-delay:.36s}
+}
+@keyframes descer{from{opacity:0;transform:translateY(-30px)}}
+@keyframes abrir{from{opacity:0;transform:scale(.6)}}
