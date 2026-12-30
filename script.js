@@ -4,7 +4,7 @@ document.querySelectorAll("[data-zap]").forEach(a => { a.href = zap(a.dataset.za
 
 // Casa da logo: escolha do problema
 const COMODOS = {
-  eletrica: ["elétrica", ["Tomadas e interruptores", "Chuveiro e fio terra", "Quadro, disjuntor e iluminação"]],
+  eletrica: ["elétrica", ["Tomadas e interruptores", "Chuveiro e fio terra", "Instalação completa da fiação da casa", "Quadro, disjuntor e iluminação"]],
   internet: ["internet, Wi-Fi ou câmeras", ["Roteador e Wi-Fi fraco", "Câmeras Wi-Fi e IP", "Interfone e cerca elétrica"]],
   informatica: ["informática ou TV", ["Computador ou notebook lento", "Instalação e manutenção de PC", "TV e TV a cabo"]],
   reparos: ["montagem ou pequenos reparos", ["Montagem de pequenos móveis", "Portas e dobradiças", "Fixações e acessórios"]]
