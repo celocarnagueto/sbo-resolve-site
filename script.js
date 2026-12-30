@@ -28,6 +28,7 @@ const SERIES = [
   ["Retirada de interfone", ["DgdTZ5BCqOn","DgfY9Q2iGWm"]]
 ];
 const SOLTOS = [
+  ["DhlxDYVCDAo","Troca de ventilador de teto","Elétrica"],
   ["DhBTkEPCut_","Troca de quadro elétrico com DPS","Elétrica"],
   ["DhQHpjrCgvb","Fio terra para os chuveiros","Elétrica"],
   ["Dg2hGmSCCL4","Instalação de câmera Wi-Fi","Câmeras"],
