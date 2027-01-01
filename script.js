@@ -21,6 +21,7 @@ escolher("eletrica");
 
 // Vídeos. Para adicionar um novo: copie o código do link (instagram.com/reel/CÓDIGO/)
 const SERIES = [
+  ["Troca de ventilador de teto", ["DhlxDYVCDAo","Dhn1tgSCoX4"]],
   ["Recuperação de iluminação após furto", ["DhG3DY8i4Ed","DhI6_BLipRF","DhLMbUdi-4a","DhNwg_hiZyJ"]],
   ["Interfone instalado na casa nova", ["DgiCWAqClRp","DgkxznpCM5_","DgnU50tCtsR","Dgp0QJGx_Du","DgumQN_CU0v"]],
   ["Conserto de cerca elétrica", ["DgGbPRPMRqB","DgGl0e5sVpa","DgGrmXOsdWI","DgGtu8ls3NT"]],
@@ -28,7 +29,6 @@ const SERIES = [
   ["Retirada de interfone", ["DgdTZ5BCqOn","DgfY9Q2iGWm"]]
 ];
 const SOLTOS = [
-  ["DhlxDYVCDAo","Troca de ventilador de teto","Elétrica"],
   ["DhBTkEPCut_","Troca de quadro elétrico com DPS","Elétrica"],
   ["DhQHpjrCgvb","Fio terra para os chuveiros","Elétrica"],
   ["Dg2hGmSCCL4","Instalação de câmera Wi-Fi","Câmeras"],
